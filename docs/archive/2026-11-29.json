@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-11-29T09:21:30.881633-07:00",
+  "date": "2026-11-29",
+  "tldr": [
+    "Spain's snap general election could lead to a far-right party entering government for the first time since the country's return to democracy.",
+    "Federal regulators closed United Fidelity Bank, marking it as the largest U.S. bank failure since 2024 and the seventh this year.",
+    "Iran reportedly utilized Starlink satellites to assist in strikes on American military bases, leading to SpaceX implementing strict identity-verification requirements."
+  ],
+  "market": {
+    "sp500": {
+      "value": 7297.49,
+      "change": 114.71,
+      "asof": "2026-11-27"
+    },
+    "ndx": {
+      "value": 24129.5,
+      "change": 543.7,
+      "asof": "2026-11-27"
+    },
+    "why": "The provided articles do not offer a direct explanation for the S&P 500 and Nasdaq Composite's specific upward movement on this day."
+  },
+  "yield_10y": {
+    "value": 4.94,
+    "change": 0.09,
+    "asof": "2026-11-27",
+    "why": "The provided articles do not offer a direct explanation for the 10-year Treasury yield's specific movement on this day."
+  },
+  "vix": {
+    "value": 23.81,
+    "change": -2.99,
+    "asof": "2026-11-27",
+    "why": "The provided articles do not offer a direct explanation for the VIX's specific downward movement on this day."
+  },
+  "breadth": {
+    "sp500": {
+      "value": 59.4,
+      "asof": "2026-11-27",
+      "status": "healthy",
+      "matched": 500,
+      "stale": false
+    },
+    "ndx100": {
+      "value": 49.0,
+      "asof": "2026-11-27",
+      "status": "healthy",
+      "matched": 96,
+      "stale": false
+    }
+  },
+  "watchlist": [
+    {
+      "symbol": "SOXL",
+      "what": "3x semiconductors",
+      "value": 36.57,
+      "day_move": 14.21,
+      "asof": "2026-11-27",
+      "rsi": 36.0,
+      "rsi_zone": "neutral",
+      "low": 30.88,
+      "high": 102.39,
+      "band_pct": 8.0,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 8% of the way up its 1-month band. Big session: up 14.2% in a day."
+    },
+    {
+      "symbol": "SPXL",
+      "what": "3x S&P 500",
+      "value": 234.77,
+      "day_move": 5.03,
+      "asof": "2026-11-27",
+      "rsi": 42.8,
+      "rsi_zone": "neutral",
+      "low": 201.97,
+      "high": 285.67,
+      "band_pct": 39.2,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 39% of the way up its 1-month band."
+    },
+    {
+      "symbol": "TQQQ",
+      "what": "3x Nasdaq-100",
+      "value": 48.85,
+      "day_move": 7.88,
+      "asof": "2026-11-27",
+      "rsi": 40.7,
+      "rsi_zone": "neutral",
+      "low": 41.2,
+      "high": 69.26,
+      "band_pct": 27.3,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 27% of the way up its 1-month band. Big session: up 7.9% in a day."
+    }
+  ],
+  "watchlist_missing": [],
+  "mortgage": {
+    "value": 7.21,
+    "change": -0.07,
+    "asof": "2026-11-25",
+    "why": "The 30-year fixed mortgage rate, based on a weekly survey released on 2026-11-25, showed a slight decrease. The provided articles do not offer a specific explanation for this movement, and the daily market data for the 10-year Treasury yield on this date showed an increase, which is not consistent with the reported weekly mortgage rate decrease."
+  },
+  "policy": [
+    {
+      "what_happened": "The OCC, the Board, and the Bureau are finalizing amendments to regulations that implement special appraisal requirements for higher-priced mortgage loans.",
+      "effect": "Your mortgage loan is exempt from these special appraisal requirements if it is $25,000 or less, when the rule takes effect on January 1, 2027.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+      "status": "Final rule",
+      "effective_date": "2027-01-01",
+      "source": "Federal Register"
+    }
+  ],
+  "policy_upcoming": [
+    {
+      "what_happened": "Temporary regulations were issued concerning a new nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations.",
+      "effect": "A new nonrefundable Federal tax credit becomes available for qualified contributions to scholarship granting organizations in 2027 and later taxable years.",
+      "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20264/federal-scholarship-tax-credit",
+      "status": "Final rule",
+      "effective_date": "2026-12-01",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "Final rules set forth requirements for price transparency reporting for non-grandfathered group health plans and health insurance issuers.",
+      "effect": "Your employer health insurance plan has new price transparency reporting requirements that become effective on December 7, 2026.",
+      "url": "https://www.federalregister.gov/documents/2026/10/06/2026-20447/transparency-in-coverage",
+      "status": "Final rule",
+      "effective_date": "2026-12-07",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "This final rule revises HUD's Section 214 regulations for verifying eligible status.",
+      "effect": "You must verify U.S. citizenship or eligible immigration status if you apply for housing assistance under a covered program.",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+      "status": "Final rule",
+      "effective_date": "2026-12-14",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "A Utah bill modifies provisions related to the property tax exemption process.",
+      "effect": "Once you own a home, you will have deadlines for filing an application for a property tax exemption with the county board of equalization and for the board to render a decision.",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0236.html",
+      "status": "Signed in Utah",
+      "effective_date": "2027-01-01",
+      "source": "Utah Legislature"
+    },
+    {
+      "what_happened": "A bill amends requirements for health insurance preauthorization in Utah.",
+      "effect": "Your health insurer must make an authorization or adverse preauthorization determination within a defined maximum time.",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0319.html",
+      "status": "Signed in Utah",
+      "effective_date": "2027-01-01",
+      "source": "Utah Legislature"
+    }
+  ],
+  "policy_week": [
+    {
+      "what_happened": "The OCC, the Board, and the Bureau are finalizing amendments to regulations that implement special appraisal requirements for higher-priced mortgage loans.",
+      "effect": "Your mortgage loan is exempt from these special appraisal requirements if it is $25,000 or less, when the rule takes effect on January 1, 2027.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+      "status": "Final rule",
+      "effective_date": "2027-01-01",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "This final rule revises HUD's Section 214 regulations for verifying eligible status.",
+      "effect": "You must verify U.S. citizenship or eligible immigration status if you apply for housing assistance under a covered program.",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+      "status": "Final rule",
+      "effective_date": "2026-12-14",
+      "source": "Federal Register"
+    }
+  ],
+  "policy_calendar": [
+    {
+      "date": "2026-11-24",
+      "label": "FHFA set the 2027 baseline conforming loan limit at $855,400 for one-unit homes, announced Nov 24",
+      "note": "Up $22,650 from 2026. It applies to loans made from January 1, 2027, and is the line between a conforming mortgage and a jumbo one in most of the US. High-cost counties have higher limits on FHFA's county list.",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+      "announced": "2026-11-24"
+    }
+  ],
+  "tech": [
+    {
+      "summary": "Iran reportedly used Starlink satellites to aid in strikes on American military bases across the Middle East, prompting SpaceX to implement strict identity-verification requirements for the system.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war"
+    },
+    {
+      "summary": "Health-tech companies and hospitals are increasingly utilizing artificial intelligence to create staff schedules, aiming to reduce the time clinicians spend on administrative paperwork.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+    },
+    {
+      "summary": "A Google account was reportedly banned following usage of its Gemini AI, leading to discussion around policies concerning the interaction with and implications of advanced AI models.",
+      "source": "Hacker News",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+    }
+  ],
+  "world": [
+    {
+      "summary": "Spain is holding a snap general election that could result in a far-right party entering government for the first time since the country's return to democracy, with Prime Minister Pedro S\nchez's political future uncertain.",
+      "source": "Guardian World",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+    },
+    {
+      "summary": "France's national statistics office has reported that the economy contracted by 0.2 percent, officially placing the country into a recession as upcoming elections loom.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss"
+    },
+    {
+      "summary": "The Democratic Republic of Congo is experiencing its worst Ebola outbreak, with deaths surpassing 6,000 amid ongoing armed conflict and significant gaps in healthcare infrastructure.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
+    },
+    {
+      "summary": "Iran's currency has reached a new low, trading at 3 million rials to the U.S. dollar, as the government continues to print money to address its economic crisis.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss"
+    }
+  ],
+  "us": [
+    {
+      "summary": "Federal regulators have closed United Fidelity Bank, marking the seventh U.S. bank failure this year and the largest since 2024.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+    },
+    {
+      "summary": "The EPA announced that initial tests following the controlled detonation of approximately five tons of explosive lead azide in Iowa showed no toxic lead contamination in the area.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+    },
+    {
+      "summary": "The 100th Macy's Thanksgiving Day Parade marched on in New York City after being delayed due to a storm, drawing thousands of spectators to the celebration.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on"
+    }
+  ],
+  "science": [
+    {
+      "summary": "The Democratic Republic of Congo is experiencing its worst Ebola outbreak, with deaths surpassing 6,000 amid ongoing armed conflict and significant gaps in healthcare infrastructure.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
+    },
+    {
+      "summary": "California voters approved a ballot measure that will fund $8.4 billion in immunology research, with half of the allocated funding directed to a research group financed by the billionaire who advocated for the measure.",
+      "source": "NPR Science",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab"
+    }
+  ],
+  "weekly_recap": "This week began with a significant global stock market sell-off, particularly in the tech sector, pushing major indices into correction territory, but markets later rebounded, ending the week on a positive note. Internationally, climate talks concluded without a consensus deal on fossil fuels, while Ukraine reported sinking a Russian warship. SpaceX gained approval for a large Starlink satellite deployment for data centers, and the US Army successfully detonated explosives in Iowa with initial positive lead readings. Looking ahead, investors will observe if stock markets continue to build on recent momentum, with Salesforce earnings among the upcoming corporate reports, and India's Parliament holding a special session on increasing Lok Sabha seats.",
+  "data_availability": {
+    "sp500": true,
+    "ndx": true,
+    "vix": true,
+    "ten_year": true,
+    "news_world": true,
+    "news_us": true,
+    "news_science": true,
+    "news_business": true,
+    "news_tech": true,
+    "summary": "ok",
+    "summary_error": null,
+    "breadth": true,
+    "policy": true,
+    "mortgage": true,
+    "watchlist": true
+  }
+}

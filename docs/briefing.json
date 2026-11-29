@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T09:15:11.814087-07:00",
-  "date": "2026-11-28",
+  "generated_at": "2026-11-29T09:21:30.881633-07:00",
+  "date": "2026-11-29",
   "tldr": [
-    "Taiwan's ruling Democratic Progressive Party secured its best local election result in a decade, nearly doubling its controlled constituencies.",
-    "The US government is increasing its focus on kratom following overdose deaths, while advocates emphasize the distinction between natural and chemically enhanced forms of the drug.",
-    "California voters approved a ballot measure that allocates $8.4 billion for immunology research, with half of the funding directed to a research group founded by the measure's billionaire proponent."
+    "Spain's snap general election could lead to a far-right party entering government for the first time since the country's return to democracy.",
+    "Federal regulators closed United Fidelity Bank, marking it as the largest U.S. bank failure since 2024 and the seventh this year.",
+    "Iran reportedly utilized Starlink satellites to assist in strikes on American military bases, leading to SpaceX implementing strict identity-verification requirements."
   ],
   "market": {
     "sp500": {
@@ -17,19 +17,19 @@
       "change": 543.7,
       "asof": "2026-11-27"
     },
-    "why": "Equity markets closed higher, with the S&P 500 and Nasdaq Composite both gaining, driven by a reported tech rally and robust holiday spending expectations despite inflation, alongside a significant upward revision in third-quarter GDP data."
+    "why": "The provided articles do not offer a direct explanation for the S&P 500 and Nasdaq Composite's specific upward movement on this day."
   },
   "yield_10y": {
     "value": 4.94,
     "change": 0.09,
     "asof": "2026-11-27",
-    "why": "The 10-year Treasury yield increased, likely influenced by the upward revision of the third-quarter GDP data indicating a stronger economy, and ongoing concerns about potential oil supply disruptions from the Iran war which could fuel inflation."
+    "why": "The provided articles do not offer a direct explanation for the 10-year Treasury yield's specific movement on this day."
   },
   "vix": {
     "value": 23.81,
     "change": -2.99,
     "asof": "2026-11-27",
-    "why": "The VIX, an indicator of market volatility, decreased. This suggests reduced investor fear and uncertainty, aligning with the positive movements seen in the S&P 500 and Nasdaq Composite."
+    "why": "The provided articles do not offer a direct explanation for the VIX's specific downward movement on this day."
   },
   "breadth": {
     "sp500": {
@@ -99,9 +99,18 @@
     "value": 7.21,
     "change": -0.07,
     "asof": "2026-11-25",
-    "why": "The 30-year fixed mortgage rate, as reported in a weekly survey released November 25, decreased by 0.07%. The articles do not provide specific reasons for this weekly change, but mortgage rates generally track the direction of 10-year Treasury yields over recent days, which were trending upwards on November 27."
+    "why": "The 30-year fixed mortgage rate, based on a weekly survey released on 2026-11-25, showed a slight decrease. The provided articles do not offer a specific explanation for this movement, and the daily market data for the 10-year Treasury yield on this date showed an increase, which is not consistent with the reported weekly mortgage rate decrease."
   },
-  "policy": [],
+  "policy": [
+    {
+      "what_happened": "The OCC, the Board, and the Bureau are finalizing amendments to regulations that implement special appraisal requirements for higher-priced mortgage loans.",
+      "effect": "Your mortgage loan is exempt from these special appraisal requirements if it is $25,000 or less, when the rule takes effect on January 1, 2027.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+      "status": "Final rule",
+      "effective_date": "2027-01-01",
+      "source": "Federal Register"
+    }
+  ],
   "policy_upcoming": [
     {
       "what_happened": "Temporary regulations were issued concerning a new nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations.",
@@ -146,6 +155,14 @@
   ],
   "policy_week": [
     {
+      "what_happened": "The OCC, the Board, and the Bureau are finalizing amendments to regulations that implement special appraisal requirements for higher-priced mortgage loans.",
+      "effect": "Your mortgage loan is exempt from these special appraisal requirements if it is $25,000 or less, when the rule takes effect on January 1, 2027.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+      "status": "Final rule",
+      "effective_date": "2027-01-01",
+      "source": "Federal Register"
+    },
+    {
       "what_happened": "This final rule revises HUD's Section 214 regulations for verifying eligible status.",
       "effect": "You must verify U.S. citizenship or eligible immigration status if you apply for housing assistance under a covered program.",
       "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
@@ -165,58 +182,73 @@
   ],
   "tech": [
     {
-      "summary": "Malicious GGUF LLM models containing hidden malware have affected approximately 2,400 victims on Hugging Face.",
-      "source": "Hacker News",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      "summary": "Iran reportedly used Starlink satellites to aid in strikes on American military bases across the Middle East, prompting SpaceX to implement strict identity-verification requirements for the system.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war"
     },
     {
-      "summary": "Google's DeepCrossAttention technique has achieved comparable model quality while running up to three times faster than previous methods.",
-      "source": "Hacker News",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+      "summary": "Health-tech companies and hospitals are increasingly utilizing artificial intelligence to create staff schedules, aiming to reduce the time clinicians spend on administrative paperwork.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
     },
     {
-      "summary": "A project called Unkernel allows the real Linux kernel to be compiled to WebAssembly, demonstrating new possibilities for operating system deployment.",
+      "summary": "A Google account was reportedly banned following usage of its Gemini AI, leading to discussion around policies concerning the interaction with and implications of advanced AI models.",
       "source": "Hacker News",
-      "url": "https://unkernel.dev"
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581"
     }
   ],
   "world": [
     {
-      "summary": "Taiwan's ruling Democratic Progressive Party achieved its strongest performance in a decade during local elections, nearly doubling its control of constituencies, an outcome likely to provoke Beijing.",
+      "summary": "Spain is holding a snap general election that could result in a far-right party entering government for the first time since the country's return to democracy, with Prime Minister Pedro S\nchez's political future uncertain.",
       "source": "Guardian World",
-      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
     },
     {
-      "summary": "An explosion in Afghanistan, attributed to carelessness at an explosives depot, killed 10 students and injured over 100 people.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+      "summary": "France's national statistics office has reported that the economy contracted by 0.2 percent, officially placing the country into a recession as upcoming elections loom.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss"
+    },
+    {
+      "summary": "The Democratic Republic of Congo is experiencing its worst Ebola outbreak, with deaths surpassing 6,000 amid ongoing armed conflict and significant gaps in healthcare infrastructure.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
+    },
+    {
+      "summary": "Iran's currency has reached a new low, trading at 3 million rials to the U.S. dollar, as the government continues to print money to address its economic crisis.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss"
     }
   ],
   "us": [
     {
-      "summary": "A powerful storm impacted the East Coast, causing widespread power outages and travel disruptions, while Black Friday sales were predicted to reach record levels despite rising energy prices.",
+      "summary": "Federal regulators have closed United Fidelity Bank, marking the seventh U.S. bank failure this year and the largest since 2024.",
       "source": "NPR National",
-      "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court"
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
     },
     {
-      "summary": "California voters passed a ballot measure proposed by a billionaire to fund $8.4 billion in immunology research, with half of the allocation going to a research group supported by the same individual.",
-      "source": "NPR Science",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab"
+      "summary": "The EPA announced that initial tests following the controlled detonation of approximately five tons of explosive lead azide in Iowa showed no toxic lead contamination in the area.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+    },
+    {
+      "summary": "The 100th Macy's Thanksgiving Day Parade marched on in New York City after being delayed due to a storm, drawing thousands of spectators to the celebration.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on"
     }
   ],
   "science": [
     {
-      "summary": "A cheaper HIV prevention jab, Lenacapavir, which is nearly 100% effective and administered twice a year, is now being introduced in Africa, offering hope to millions.",
-      "source": "BBC Health",
-      "url": "https://www.bbc.co.uk/news/articles/cmly7jve72r2o?at_medium=RSS&at_campaign=rss"
+      "summary": "The Democratic Republic of Congo is experiencing its worst Ebola outbreak, with deaths surpassing 6,000 amid ongoing armed conflict and significant gaps in healthcare infrastructure.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
     },
     {
-      "summary": "Health officials in England are urging those at risk to get vaccinated immediately due to a surge in severe flu cases and a warning from an NHS boss about a 'horrible spike' in hospital admissions.",
-      "source": "BBC Health",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o?at_medium=RSS&at_campaign=rss"
+      "summary": "California voters approved a ballot measure that will fund $8.4 billion in immunology research, with half of the allocated funding directed to a research group financed by the billionaire who advocated for the measure.",
+      "source": "NPR Science",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab"
     }
   ],
-  "weekly_recap": null,
+  "weekly_recap": "This week began with a significant global stock market sell-off, particularly in the tech sector, pushing major indices into correction territory, but markets later rebounded, ending the week on a positive note. Internationally, climate talks concluded without a consensus deal on fossil fuels, while Ukraine reported sinking a Russian warship. SpaceX gained approval for a large Starlink satellite deployment for data centers, and the US Army successfully detonated explosives in Iowa with initial positive lead readings. Looking ahead, investors will observe if stock markets continue to build on recent momentum, with Salesforce earnings among the upcoming corporate reports, and India's Parliament holding a special session on increasing Lok Sabha seats.",
   "data_availability": {
     "sp500": true,
     "ndx": true,
