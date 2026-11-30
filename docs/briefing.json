@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T09:21:30.881633-07:00",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30T13:20:51.791594-07:00",
+  "date": "2026-11-30",
   "tldr": [
-    "Spain's snap general election could lead to a far-right party entering government for the first time since the country's return to democracy.",
-    "Federal regulators closed United Fidelity Bank, marking it as the largest U.S. bank failure since 2024 and the seventh this year.",
-    "Iran reportedly utilized Starlink satellites to assist in strikes on American military bases, leading to SpaceX implementing strict identity-verification requirements."
+    "Anthropic delayed the release of its new AI model to focus on enhanced safety measures and address \"self-improvement\" concerns.",
+    "In the US, federal regulators closed United Fidelity Bank, marking the seventh bank failure of the year.",
+    "Globally, Germany and Italy cautioned Ukraine against widening the conflict following reports of strikes in Libya and the Baltic."
   ],
   "market": {
     "sp500": {
@@ -17,23 +17,23 @@
       "change": 543.7,
       "asof": "2026-11-27"
     },
-    "why": "The provided articles do not offer a direct explanation for the S&P 500 and Nasdaq Composite's specific upward movement on this day."
+    "why": "The stock market saw gains, driven by a stable market backdrop and an extended rebound in the technology and chip sectors."
   },
   "yield_10y": {
-    "value": 4.94,
-    "change": 0.09,
-    "asof": "2026-11-27",
-    "why": "The provided articles do not offer a direct explanation for the 10-year Treasury yield's specific movement on this day."
+    "value": 4.92,
+    "change": -0.01,
+    "asof": "2026-11-30",
+    "why": "Bond traders are anticipating potential future Federal Reserve rate hikes, though the 10-year Treasury yield experienced a slight decrease in its most recent close."
   },
   "vix": {
     "value": 23.81,
     "change": -2.99,
     "asof": "2026-11-27",
-    "why": "The provided articles do not offer a direct explanation for the VIX's specific downward movement on this day."
+    "why": "The VIX declined, reflecting a decrease in market volatility as a more stable backdrop emerged for stocks."
   },
   "breadth": {
     "sp500": {
-      "value": 59.4,
+      "value": 58.0,
       "asof": "2026-11-27",
       "status": "healthy",
       "matched": 500,
@@ -99,18 +99,9 @@
     "value": 7.21,
     "change": -0.07,
     "asof": "2026-11-25",
-    "why": "The 30-year fixed mortgage rate, based on a weekly survey released on 2026-11-25, showed a slight decrease. The provided articles do not offer a specific explanation for this movement, and the daily market data for the 10-year Treasury yield on this date showed an increase, which is not consistent with the reported weekly mortgage rate decrease."
+    "why": "Mortgage rates saw a slight decline in the latest weekly survey, tracking the general direction of the 10-year Treasury yield over recent days."
   },
-  "policy": [
-    {
-      "what_happened": "The OCC, the Board, and the Bureau are finalizing amendments to regulations that implement special appraisal requirements for higher-priced mortgage loans.",
-      "effect": "Your mortgage loan is exempt from these special appraisal requirements if it is $25,000 or less, when the rule takes effect on January 1, 2027.",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
-      "status": "Final rule",
-      "effective_date": "2027-01-01",
-      "source": "Federal Register"
-    }
-  ],
+  "policy": [],
   "policy_upcoming": [
     {
       "what_happened": "Temporary regulations were issued concerning a new nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations.",
@@ -182,73 +173,68 @@
   ],
   "tech": [
     {
-      "summary": "Iran reportedly used Starlink satellites to aid in strikes on American military bases across the Middle East, prompting SpaceX to implement strict identity-verification requirements for the system.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/science/1045688/iran-starlink-war"
-    },
-    {
-      "summary": "Health-tech companies and hospitals are increasingly utilizing artificial intelligence to create staff schedules, aiming to reduce the time clinicians spend on administrative paperwork.",
+      "summary": "Amazon introduced new AI-powered word processor and spreadsheet applications, presenting a challenge to existing productivity software from companies like Microsoft.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
     },
     {
-      "summary": "A Google account was reportedly banned following usage of its Gemini AI, leading to discussion around policies concerning the interaction with and implications of advanced AI models.",
-      "source": "Hacker News",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+      "summary": "AI technology has reportedly assisted in solving a significant problem in mathematics, indicating its growing capabilities in complex theoretical fields.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
     }
   ],
   "world": [
     {
-      "summary": "Spain is holding a snap general election that could result in a far-right party entering government for the first time since the country's return to democracy, with Prime Minister Pedro S\nchez's political future uncertain.",
+      "summary": "Germany and Italy have cautioned Ukraine against broadening the conflict with Russia, following reports of Ukrainian strikes in Libya and the Baltic, expressing fears of broader escalation.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+    },
+    {
+      "summary": "Venezuela's opposition leader, Mar\u00eda Corina Machado, called on the nearly 8 million citizens who have left the country over the past decade to return home as she presented her vision for Venezuela's future.",
       "source": "Guardian World",
-      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+      "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates"
     },
     {
-      "summary": "France's national statistics office has reported that the economy contracted by 0.2 percent, officially placing the country into a recession as upcoming elections loom.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss"
+      "summary": "The Labour government in the UK is facing a potential conflict with unions as it plans to limit public sector pay raises to 2.4% for 2027-28, which could result in real-terms wage cuts for millions of workers.",
+      "source": "Guardian World",
+      "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut"
     },
     {
-      "summary": "The Democratic Republic of Congo is experiencing its worst Ebola outbreak, with deaths surpassing 6,000 amid ongoing armed conflict and significant gaps in healthcare infrastructure.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
-    },
-    {
-      "summary": "Iran's currency has reached a new low, trading at 3 million rials to the U.S. dollar, as the government continues to print money to address its economic crisis.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss"
+      "summary": "Lebanon has arrested Bassam al-Hassan, a Syrian ex-general wanted in connection with chemical weapons attacks, who previously oversaw Syria's chemical weapons program.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "us": [
     {
-      "summary": "Federal regulators have closed United Fidelity Bank, marking the seventh U.S. bank failure this year and the largest since 2024.",
+      "summary": "Federal regulators closed United Fidelity Bank, making it the seventh U.S. bank to fail this year and the largest closure since 2024.",
       "source": "NPR National",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
     },
     {
-      "summary": "The EPA announced that initial tests following the controlled detonation of approximately five tons of explosive lead azide in Iowa showed no toxic lead contamination in the area.",
+      "summary": "The College Board reported that hackers likely utilized AI tools to access student accounts, gaining access to names and emails of some users in systems for opening accounts and applying for financial aid.",
       "source": "NPR National",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
     },
     {
-      "summary": "The 100th Macy's Thanksgiving Day Parade marched on in New York City after being delayed due to a storm, drawing thousands of spectators to the celebration.",
+      "summary": "The Senate passed BAAJA, a broad permitting reform bill, with groups now urging the House to either improve or reject the legislation.",
       "source": "NPR National",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on"
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
     }
   ],
   "science": [
     {
-      "summary": "The Democratic Republic of Congo is experiencing its worst Ebola outbreak, with deaths surpassing 6,000 amid ongoing armed conflict and significant gaps in healthcare infrastructure.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
+      "summary": "Anthropic has identified a theoretical method to crack advanced encryption, though experts state it poses no immediate public risk and may never be truly usable.",
+      "source": "NPR Science",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
     },
     {
-      "summary": "California voters approved a ballot measure that will fund $8.4 billion in immunology research, with half of the allocated funding directed to a research group financed by the billionaire who advocated for the measure.",
-      "source": "NPR Science",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab"
+      "summary": "A growing body of evidence suggests that maintaining a consistent sleep schedule is a significant factor in promoting better overall health.",
+      "source": "NPR Health",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health"
     }
   ],
-  "weekly_recap": "This week began with a significant global stock market sell-off, particularly in the tech sector, pushing major indices into correction territory, but markets later rebounded, ending the week on a positive note. Internationally, climate talks concluded without a consensus deal on fossil fuels, while Ukraine reported sinking a Russian warship. SpaceX gained approval for a large Starlink satellite deployment for data centers, and the US Army successfully detonated explosives in Iowa with initial positive lead readings. Looking ahead, investors will observe if stock markets continue to build on recent momentum, with Salesforce earnings among the upcoming corporate reports, and India's Parliament holding a special session on increasing Lok Sabha seats.",
+  "weekly_recap": null,
   "data_availability": {
     "sp500": true,
     "ndx": true,

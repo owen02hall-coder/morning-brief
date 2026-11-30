@@ -1,0 +1,255 @@
+{
+  "generated_at": "2026-11-30T13:20:51.791594-07:00",
+  "date": "2026-11-30",
+  "tldr": [
+    "Anthropic delayed the release of its new AI model to focus on enhanced safety measures and address \"self-improvement\" concerns.",
+    "In the US, federal regulators closed United Fidelity Bank, marking the seventh bank failure of the year.",
+    "Globally, Germany and Italy cautioned Ukraine against widening the conflict following reports of strikes in Libya and the Baltic."
+  ],
+  "market": {
+    "sp500": {
+      "value": 7297.49,
+      "change": 114.71,
+      "asof": "2026-11-27"
+    },
+    "ndx": {
+      "value": 24129.5,
+      "change": 543.7,
+      "asof": "2026-11-27"
+    },
+    "why": "The stock market saw gains, driven by a stable market backdrop and an extended rebound in the technology and chip sectors."
+  },
+  "yield_10y": {
+    "value": 4.92,
+    "change": -0.01,
+    "asof": "2026-11-30",
+    "why": "Bond traders are anticipating potential future Federal Reserve rate hikes, though the 10-year Treasury yield experienced a slight decrease in its most recent close."
+  },
+  "vix": {
+    "value": 23.81,
+    "change": -2.99,
+    "asof": "2026-11-27",
+    "why": "The VIX declined, reflecting a decrease in market volatility as a more stable backdrop emerged for stocks."
+  },
+  "breadth": {
+    "sp500": {
+      "value": 58.0,
+      "asof": "2026-11-27",
+      "status": "healthy",
+      "matched": 500,
+      "stale": false
+    },
+    "ndx100": {
+      "value": 49.0,
+      "asof": "2026-11-27",
+      "status": "healthy",
+      "matched": 96,
+      "stale": false
+    }
+  },
+  "watchlist": [
+    {
+      "symbol": "SOXL",
+      "what": "3x semiconductors",
+      "value": 36.57,
+      "day_move": 14.21,
+      "asof": "2026-11-27",
+      "rsi": 36.0,
+      "rsi_zone": "neutral",
+      "low": 30.88,
+      "high": 102.39,
+      "band_pct": 8.0,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 8% of the way up its 1-month band. Big session: up 14.2% in a day."
+    },
+    {
+      "symbol": "SPXL",
+      "what": "3x S&P 500",
+      "value": 234.77,
+      "day_move": 5.03,
+      "asof": "2026-11-27",
+      "rsi": 42.8,
+      "rsi_zone": "neutral",
+      "low": 201.97,
+      "high": 285.67,
+      "band_pct": 39.2,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 39% of the way up its 1-month band."
+    },
+    {
+      "symbol": "TQQQ",
+      "what": "3x Nasdaq-100",
+      "value": 48.85,
+      "day_move": 7.88,
+      "asof": "2026-11-27",
+      "rsi": 40.7,
+      "rsi_zone": "neutral",
+      "low": 41.2,
+      "high": 69.26,
+      "band_pct": 27.3,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 27% of the way up its 1-month band. Big session: up 7.9% in a day."
+    }
+  ],
+  "watchlist_missing": [],
+  "mortgage": {
+    "value": 7.21,
+    "change": -0.07,
+    "asof": "2026-11-25",
+    "why": "Mortgage rates saw a slight decline in the latest weekly survey, tracking the general direction of the 10-year Treasury yield over recent days."
+  },
+  "policy": [],
+  "policy_upcoming": [
+    {
+      "what_happened": "Temporary regulations were issued concerning a new nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations.",
+      "effect": "A new nonrefundable Federal tax credit becomes available for qualified contributions to scholarship granting organizations in 2027 and later taxable years.",
+      "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20264/federal-scholarship-tax-credit",
+      "status": "Final rule",
+      "effective_date": "2026-12-01",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "Final rules set forth requirements for price transparency reporting for non-grandfathered group health plans and health insurance issuers.",
+      "effect": "Your employer health insurance plan has new price transparency reporting requirements that become effective on December 7, 2026.",
+      "url": "https://www.federalregister.gov/documents/2026/10/06/2026-20447/transparency-in-coverage",
+      "status": "Final rule",
+      "effective_date": "2026-12-07",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "This final rule revises HUD's Section 214 regulations for verifying eligible status.",
+      "effect": "You must verify U.S. citizenship or eligible immigration status if you apply for housing assistance under a covered program.",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+      "status": "Final rule",
+      "effective_date": "2026-12-14",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "A Utah bill modifies provisions related to the property tax exemption process.",
+      "effect": "Once you own a home, you will have deadlines for filing an application for a property tax exemption with the county board of equalization and for the board to render a decision.",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0236.html",
+      "status": "Signed in Utah",
+      "effective_date": "2027-01-01",
+      "source": "Utah Legislature"
+    },
+    {
+      "what_happened": "A bill amends requirements for health insurance preauthorization in Utah.",
+      "effect": "Your health insurer must make an authorization or adverse preauthorization determination within a defined maximum time.",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0319.html",
+      "status": "Signed in Utah",
+      "effective_date": "2027-01-01",
+      "source": "Utah Legislature"
+    }
+  ],
+  "policy_week": [
+    {
+      "what_happened": "The OCC, the Board, and the Bureau are finalizing amendments to regulations that implement special appraisal requirements for higher-priced mortgage loans.",
+      "effect": "Your mortgage loan is exempt from these special appraisal requirements if it is $25,000 or less, when the rule takes effect on January 1, 2027.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+      "status": "Final rule",
+      "effective_date": "2027-01-01",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "This final rule revises HUD's Section 214 regulations for verifying eligible status.",
+      "effect": "You must verify U.S. citizenship or eligible immigration status if you apply for housing assistance under a covered program.",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+      "status": "Final rule",
+      "effective_date": "2026-12-14",
+      "source": "Federal Register"
+    }
+  ],
+  "policy_calendar": [
+    {
+      "date": "2026-11-24",
+      "label": "FHFA set the 2027 baseline conforming loan limit at $855,400 for one-unit homes, announced Nov 24",
+      "note": "Up $22,650 from 2026. It applies to loans made from January 1, 2027, and is the line between a conforming mortgage and a jumbo one in most of the US. High-cost counties have higher limits on FHFA's county list.",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+      "announced": "2026-11-24"
+    }
+  ],
+  "tech": [
+    {
+      "summary": "Amazon introduced new AI-powered word processor and spreadsheet applications, presenting a challenge to existing productivity software from companies like Microsoft.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+    },
+    {
+      "summary": "AI technology has reportedly assisted in solving a significant problem in mathematics, indicating its growing capabilities in complex theoretical fields.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+    }
+  ],
+  "world": [
+    {
+      "summary": "Germany and Italy have cautioned Ukraine against broadening the conflict with Russia, following reports of Ukrainian strikes in Libya and the Baltic, expressing fears of broader escalation.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+    },
+    {
+      "summary": "Venezuela's opposition leader, Mar\u00eda Corina Machado, called on the nearly 8 million citizens who have left the country over the past decade to return home as she presented her vision for Venezuela's future.",
+      "source": "Guardian World",
+      "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates"
+    },
+    {
+      "summary": "The Labour government in the UK is facing a potential conflict with unions as it plans to limit public sector pay raises to 2.4% for 2027-28, which could result in real-terms wage cuts for millions of workers.",
+      "source": "Guardian World",
+      "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut"
+    },
+    {
+      "summary": "Lebanon has arrested Bassam al-Hassan, a Syrian ex-general wanted in connection with chemical weapons attacks, who previously oversaw Syria's chemical weapons program.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "us": [
+    {
+      "summary": "Federal regulators closed United Fidelity Bank, making it the seventh U.S. bank to fail this year and the largest closure since 2024.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+    },
+    {
+      "summary": "The College Board reported that hackers likely utilized AI tools to access student accounts, gaining access to names and emails of some users in systems for opening accounts and applying for financial aid.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+    },
+    {
+      "summary": "The Senate passed BAAJA, a broad permitting reform bill, with groups now urging the House to either improve or reject the legislation.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
+    }
+  ],
+  "science": [
+    {
+      "summary": "Anthropic has identified a theoretical method to crack advanced encryption, though experts state it poses no immediate public risk and may never be truly usable.",
+      "source": "NPR Science",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+    },
+    {
+      "summary": "A growing body of evidence suggests that maintaining a consistent sleep schedule is a significant factor in promoting better overall health.",
+      "source": "NPR Health",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health"
+    }
+  ],
+  "weekly_recap": null,
+  "data_availability": {
+    "sp500": true,
+    "ndx": true,
+    "vix": true,
+    "ten_year": true,
+    "news_world": true,
+    "news_us": true,
+    "news_science": true,
+    "news_business": true,
+    "news_tech": true,
+    "summary": "ok",
+    "summary_error": null,
+    "breadth": true,
+    "policy": true,
+    "mortgage": true,
+    "watchlist": true
+  }
+}

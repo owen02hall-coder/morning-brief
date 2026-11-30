@@ -1,22 +1,6 @@
 {
-  "generated_at": "2026-11-29T09:21:30.881633-07:00",
+  "generated_at": "2026-11-30T13:20:51.791594-07:00",
   "lessons": [
-    {
-      "id": "2026-09-28-service-motor-vehicle",
-      "date": "2026-09-28",
-      "domain": "Home, car and repair",
-      "title": "Keeping Your Car Running Well",
-      "hook": "Without regular attention, your car can become unsafe to drive, fail inspections, and even lose value.",
-      "quick": "Not regularly servicing a car can lead to parts failing or operating outside normal conditions, potentially making the vehicle unsafe for the road. Manufacturers provide a service schedule, recommending maintenance procedures at set time intervals or after certain distances, to keep the engine running as it should. Neglecting this maintenance can also mean your car might not pass required safety inspection tests in many states, which can lead to fines for continuing to drive a car that has failed.",
-      "more": "These maintenance tasks usually involve visually inspecting vehicle components for wear or leaks, and performing diagnostics to identify electrical failures or parts operating outside of normal conditions. Manufacturers recommend replacing certain lubricants that break down over time due to heat and wear, along with any parts nearing their expected failure to avoid issues while operating the vehicle. Some components may also need adjustment as they wear, such as a parking brake cable. A complete service history, usually recorded in a service book or digital record, also typically adds to the resale value of a vehicle.",
-      "deep": "There are different levels of service, such as a major service, which is more comprehensive than a full service. A major service includes all the checks of a full service but with more detailed inspections and replacements of additional wearable parts like pollen filters and brake fluid if required. As a guideline, minor services are often carried out every 6,200 to 9,300 miles, or every twelve months, whichever comes first, while major services are suggested every 19,000 to 28,000 miles. However, the actual schedule varies based on factors like the car's year, make, and model, as well as driving conditions such as extreme climate, heavy stop-and-go traffic, or towing heavy loads. Service advisors can help determine appropriate schedule intervals based on these impact parameters.",
-      "takeaway": "Review your car's service schedule from the vehicle manufacturer to understand the recommended maintenance intervals based on mileage, time, and your typical driving conditions.",
-      "source": {
-        "title": "Service (motor vehicle)",
-        "url": "https://en.wikipedia.org/wiki/Service_(motor_vehicle)"
-      },
-      "audio": {}
-    },
     {
       "id": "2026-09-29-carbon-monoxide-poisoning",
       "date": "2026-09-29",
@@ -639,11 +623,7 @@
         "title": "Student loan",
         "url": "https://en.wikipedia.org/wiki/Student_loan"
       },
-      "audio": {
-        "quick": "lessons/2026-11-09-student-loan-quick.mp3",
-        "more": "lessons/2026-11-09-student-loan-more.mp3",
-        "deep": "lessons/2026-11-09-student-loan-deep.mp3"
-      }
+      "audio": {}
     },
     {
       "id": "2026-11-10-brake",
@@ -1043,6 +1023,26 @@
         "quick": "lessons/2026-11-29-title-insurance-quick.mp3",
         "more": "lessons/2026-11-29-title-insurance-more.mp3",
         "deep": "lessons/2026-11-29-title-insurance-deep.mp3"
+      }
+    },
+    {
+      "id": "2026-11-30-spark-plug",
+      "date": "2026-11-30",
+      "domain": "Home, car and repair",
+      "title": "How Your Engine Lights Its Fuel",
+      "hook": "An often-overlooked car part is crucial for your engine to even start, and how well it runs depends on it.",
+      "quick": "If your car\u2019s engine runs roughly or feels sluggish, a small but crucial part might be failing: the spark plug. Its primary role is to deliver a precise electric spark to ignite the compressed fuel and air mixture within the engine\u2019s combustion chamber. If this spark is weak, mistimed, or the resulting fireball is too small, your engine will behave as if its ignition timing is delayed. This means the fuel won't burn efficiently, potentially reducing power and causing poor performance. The spark plug must also maintain a tight seal, containing the high pressures and temperatures of combustion over long periods of use. This failure to ignite properly can disrupt the entire combustion process.",
+      "more": "To create that spark, the plug is connected to an ignition system that generates a high voltage. Initially, the fuel and air in the gap between the plug's electrodes act as an insulator, blocking current flow. But as the voltage climbs, it changes the gases, ionizing them until they become a conductor. This allows current to surge across the gap, creating the spark. This process typically requires anywhere from 12,000 to 25,000 volts, and sometimes up to 45,000 volts, to fire correctly. The intense heat of this spark channel causes the ionized gas to expand rapidly, similar to a small explosion, which is the \"click\" you might hear if observing a spark, much like lightning and thunder.",
+      "deep": "Beyond just creating a spark, the spark plug's design is critical for reliable operation. It consists of a metal shell, a central electrode, and an insulator typically made from a hard ceramic material. This ceramic insulator has several vital jobs: it provides mechanical support for the central electrode and acts as electrical insulation to prevent the high voltage from leaking to the grounded metal shell. Its extended shape and ribs physically lengthen the surface, further improving insulation and preventing electrical energy from escaping along its surface. Crucially, the insulator\u2019s ability to conduct heat helps reduce its tendency to glow, which could otherwise prematurely ignite the fuel mixture and damage the engine. Therefore, the plug must not only spark but also seal the combustion chamber and manage heat and electricity precisely.",
+      "takeaway": "Check your car's maintenance schedule for when to inspect or replace spark plugs to ensure efficient engine operation.",
+      "source": {
+        "title": "Spark plug",
+        "url": "https://en.wikipedia.org/wiki/Spark_plug"
+      },
+      "audio": {
+        "quick": "lessons/2026-11-30-spark-plug-quick.mp3",
+        "more": "lessons/2026-11-30-spark-plug-more.mp3",
+        "deep": "lessons/2026-11-30-spark-plug-deep.mp3"
       }
     }
   ],
