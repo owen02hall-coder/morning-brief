@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-12-01T21:39:52.805186-07:00",
+  "date": "2026-12-01",
+  "tldr": [
+    "Warren Buffett, the legendary investor and chairman of Berkshire Hathaway, has died at the age of 96.",
+    "Nvidia CEO Jensen Huang faced intense questioning during closed-door House committee sessions regarding export controls and national security concerns.",
+    "The US House of Representatives passed the Bipartisan American Affordability and Jobs Act to overhaul federal energy permitting rules and fast-track power infrastructure."
+  ],
+  "market": {
+    "sp500": {
+      "value": 7404.2,
+      "change": 59.47,
+      "asof": "2026-12-01"
+    },
+    "ndx": {
+      "value": 24800.05,
+      "change": 320.84,
+      "asof": "2026-12-01"
+    },
+    "why": "Stock indices rose as corporate insiders increased purchases of shares in their own companies at the highest rate in three years, alongside reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the AI infrastructure space."
+  },
+  "yield_10y": {
+    "value": 5.05,
+    "change": 0.13,
+    "asof": "2026-12-01",
+    "why": "Treasury yields advanced alongside rising oil prices as investors digested macroeconomic developments and supply trends."
+  },
+  "vix": {
+    "value": 19.26,
+    "change": -2.7,
+    "asof": "2026-12-01",
+    "why": "Market volatility decreased as equities climbed and investor sentiment steadied following recent market fluctuations."
+  },
+  "breadth": {
+    "sp500": {
+      "value": 58.2,
+      "asof": "2026-12-01",
+      "status": "healthy",
+      "matched": 500,
+      "stale": false
+    },
+    "ndx100": {
+      "value": 49.0,
+      "asof": "2026-12-01",
+      "status": "healthy",
+      "matched": 96,
+      "stale": false
+    }
+  },
+  "watchlist": [
+    {
+      "symbol": "SOXL",
+      "what": "3x semiconductors",
+      "value": 45.67,
+      "day_move": 15.33,
+      "asof": "2026-12-01",
+      "rsi": 41.9,
+      "rsi_zone": "neutral",
+      "low": 30.88,
+      "high": 73.12,
+      "band_pct": 35.0,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 35% of the way up its 1-month band. Big session: up 15.3% in a day."
+    },
+    {
+      "symbol": "SPXL",
+      "what": "3x S&P 500",
+      "value": 244.48,
+      "day_move": 2.91,
+      "asof": "2026-12-01",
+      "rsi": 47.2,
+      "rsi_zone": "neutral",
+      "low": 201.97,
+      "high": 281.79,
+      "band_pct": 53.3,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 53% of the way up its 1-month band."
+    },
+    {
+      "symbol": "TQQQ",
+      "what": "3x Nasdaq-100",
+      "value": 53.13,
+      "day_move": 5.48,
+      "asof": "2026-12-01",
+      "rsi": 46.4,
+      "rsi_zone": "neutral",
+      "low": 41.2,
+      "high": 62.24,
+      "band_pct": 56.7,
+      "zone": "mid",
+      "action": "hold",
+      "read": "Mid-range - 57% of the way up its 1-month band."
+    }
+  ],
+  "watchlist_missing": [],
+  "mortgage": {
+    "value": 7.21,
+    "change": -0.07,
+    "asof": "2026-11-25",
+    "why": "The 30-year fixed mortgage rate tracks the 10-year Treasury yield, which experienced an increase over recent days according to weekly survey data."
+  },
+  "policy": [],
+  "policy_upcoming": [
+    {
+      "what_happened": "Final rules set forth requirements for price transparency reporting for non-grandfathered group health plans and health insurance issuers.",
+      "effect": "Your employer health insurance plan has new price transparency reporting requirements that become effective on December 7, 2026.",
+      "url": "https://www.federalregister.gov/documents/2026/10/06/2026-20447/transparency-in-coverage",
+      "status": "Final rule",
+      "effective_date": "2026-12-07",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "This final rule revises HUD's Section 214 regulations for verifying eligible status.",
+      "effect": "You must verify U.S. citizenship or eligible immigration status if you apply for housing assistance under a covered program.",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+      "status": "Final rule",
+      "effective_date": "2026-12-14",
+      "source": "Federal Register"
+    },
+    {
+      "what_happened": "A Utah bill modifies provisions related to the property tax exemption process.",
+      "effect": "Once you own a home, you will have deadlines for filing an application for a property tax exemption with the county board of equalization and for the board to render a decision.",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0236.html",
+      "status": "Signed in Utah",
+      "effective_date": "2027-01-01",
+      "source": "Utah Legislature"
+    },
+    {
+      "what_happened": "A bill amends requirements for health insurance preauthorization in Utah.",
+      "effect": "Your health insurer must make an authorization or adverse preauthorization determination within a defined maximum time.",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0319.html",
+      "status": "Signed in Utah",
+      "effective_date": "2027-01-01",
+      "source": "Utah Legislature"
+    }
+  ],
+  "policy_week": [
+    {
+      "what_happened": "The OCC, the Board, and the Bureau are finalizing amendments to regulations that implement special appraisal requirements for higher-priced mortgage loans.",
+      "effect": "Your mortgage loan is exempt from these special appraisal requirements if it is $25,000 or less, when the rule takes effect on January 1, 2027.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+      "status": "Final rule",
+      "effective_date": "2027-01-01",
+      "source": "Federal Register"
+    }
+  ],
+  "policy_calendar": [],
+  "tech": [
+    {
+      "summary": "Anthropic published theoretical research regarding advanced lattice encryption vulnerabilities, showing a potential method to crack encryption standards without posing an immediate real-world risk.",
+      "source": "NPR Science",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+    },
+    {
+      "summary": "Itch.io announced an indie game festival for unreleased titles in February 2027, following Valve's cancellation of its corresponding Steam Next Fest event.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest"
+    },
+    {
+      "summary": "Google updated its privacy settings to allow users to block AI training on their activity data without requiring them to disable their search history.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    }
+  ],
+  "world": [
+    {
+      "summary": "Warren Buffett, the billionaire investor known as the Oracle of Omaha who built Berkshire Hathaway into a global financial empire, died at age 96.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss"
+    },
+    {
+      "summary": "Papua New Guinea's parliament voted down a motion to ratify Bougainville's 2019 referendum for independence, ending a decades-long secession effort.",
+      "source": "Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"
+    },
+    {
+      "summary": "Canada revealed that malicious actors using AI-enabled tools breached approximately 125,000 global affairs files in recent cyberattacks.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss"
+    },
+    {
+      "summary": "Saudi Arabia and Qatar signed a formal defence cooperation agreement aimed at enhancing joint coordination and military partnership.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss"
+    }
+  ],
+  "us": [
+    {
+      "summary": "The Federal Aviation Administration administrator briefed congressional committees, attributing last month's national air traffic ground stop to an incompatibility between network routers.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
+    },
+    {
+      "summary": "The House of Representatives passed legislation allowing survivors of Jeffrey Epstein to sue the Justice Department regarding the handling of released investigative files, sending the bill to the Senate.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
+    },
+    {
+      "summary": "A military judge ordered the pretrial release of Air Force Major Jason Watson, who had spent more than three months in confinement following statements calling for a presidential impeachment.",
+      "source": "NPR National",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060213/air-force-major-who-called-for-trump-impeachment-is-released-from-pretrial-confinement"
+    }
+  ],
+  "science": [
+    {
+      "summary": "Health officials in England are offering the nasal flu vaccine to a cohort of one-year-olds this winter to evaluate expanding the program to all young toddlers across the country.",
+      "source": "BBC Health",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "summary": "Supplies of Creon, a vital pancreatic cancer drug facing an official serious shortage protocol lasting over two years, have begun to improve.",
+      "source": "BBC Health",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "weekly_recap": null,
+  "data_availability": {
+    "sp500": true,
+    "ndx": true,
+    "vix": true,
+    "ten_year": true,
+    "news_world": true,
+    "news_us": true,
+    "news_science": true,
+    "news_business": true,
+    "news_tech": true,
+    "summary": "ok",
+    "summary_error": null,
+    "breadth": true,
+    "policy": true,
+    "mortgage": true,
+    "watchlist": true
+  }
+}

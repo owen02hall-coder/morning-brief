@@ -1,22 +1,6 @@
 {
-  "generated_at": "2026-11-30T13:20:51.791594-07:00",
+  "generated_at": "2026-12-01T21:39:52.805186-07:00",
   "lessons": [
-    {
-      "id": "2026-09-29-carbon-monoxide-poisoning",
-      "date": "2026-09-29",
-      "domain": "Health and emergencies",
-      "title": "Carbon Monoxide Poisoning Risks and Prevention",
-      "hook": "Misdiagnosing common symptoms of carbon monoxide poisoning can have severe, even fatal, consequences.",
-      "quick": "Carbon monoxide poisoning can lead to loss of consciousness, seizures, or even death, and is responsible for more than 400 non-fire related deaths in the United States each year. It happens from breathing in too much carbon monoxide, a gas that has no color or odor and doesn't irritate. People often mistake the early signs for the flu, food poisoning, or another illness because symptoms commonly include headache, dizziness, weakness, vomiting, chest pain, and confusion. The most common acute symptom is a dull, continuous headache. Poisonings happen more often in winter, especially when people use portable generators during power outages. If you suspect carbon monoxide poisoning, it's an emergency, and emergency services are the answer.",
-      "more": "Carbon monoxide causes harm by combining with hemoglobin in the blood, which stops your blood from carrying oxygen and expelling carbon dioxide effectively. This interference with oxygen transport is why the body's most oxygen-dependent systems, like the central nervous system and the heart, are most affected. Increasing exposure can lead to a fast heart rate, low blood pressure, and irregular heart rhythms, along with severe confusion and eventually respiratory arrest. Long-term effects can include chronic fatigue and problems with memory. To help prevent this danger, make sure you have carbon monoxide detectors in your home. It is also important to properly vent gas appliances and keep chimneys clean.",
-      "deep": "Beyond detectors, also keep your vehicle's exhaust system in good repair, as motor vehicles are another source of carbon monoxide produced by incomplete burning of fuel. In general, exposures at 100 parts per million or greater are considered dangerous to human health. When diagnosis is made, it is typically based on a specific level of carboxyhemoglobin, which is the product of carbon monoxide binding with hemoglobin. For non-smokers, a level of more than 3% indicates poisoning, while for smokers, it is more than 10%. Toxicity is consistently observed at levels exceeding 15% carboxyhemoglobin, and 30% is generally considered severe carbon monoxide poisoning. If poisoning is diagnosed, treatment often involves giving 100% oxygen and supportive care until symptoms are gone and the carboxyhemoglobin level drops below 3% for non-smokers or 10% for smokers.",
-      "takeaway": "Install carbon monoxide detectors in your home and regularly check that gas appliances are properly vented and chimneys are clean.",
-      "source": {
-        "title": "Carbon monoxide poisoning",
-        "url": "https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning"
-      },
-      "audio": {}
-    },
     {
       "id": "2026-09-30-misuse-of-statistics",
       "date": "2026-09-30",
@@ -639,11 +623,7 @@
         "title": "Brake",
         "url": "https://en.wikipedia.org/wiki/Brake"
       },
-      "audio": {
-        "quick": "lessons/2026-11-10-brake-quick.mp3",
-        "more": "lessons/2026-11-10-brake-more.mp3",
-        "deep": "lessons/2026-11-10-brake-deep.mp3"
-      }
+      "audio": {}
     },
     {
       "id": "2026-11-11-hypothermia",
@@ -1043,6 +1023,26 @@
         "quick": "lessons/2026-11-30-spark-plug-quick.mp3",
         "more": "lessons/2026-11-30-spark-plug-more.mp3",
         "deep": "lessons/2026-11-30-spark-plug-deep.mp3"
+      }
+    },
+    {
+      "id": "2026-12-01-sprain",
+      "date": "2026-12-01",
+      "domain": "Health and emergencies",
+      "title": "Recognizing and treating joint sprains",
+      "hook": "Knowing how to grade a joint injury prevents you from mistaking a complete ligament tear for a simple bruise.",
+      "quick": "A sprain happens when a sudden movement forces a joint to exceed its normal range of motion, stretching or tearing the tough inelastic fibers that connect your bones together. While most sprains are mild and cause only minor swelling and bruising, moderate and severe sprains involve partial or complete tears. When a severe sprain occurs, it can cause joint instability, severe pain, and difficulty bearing weight. A ligament rupture may even produce a cracking or popping sound at the moment of injury. The majority of mild sprains can be resolved using conservative treatment, which is summarized by the acronym RICE, meaning rest, ice, compression, and elevation. Knowing the signs helps differentiate a sprain from a strain, which affects muscles or tendons and presents with cramping and muscle weakness, or a fracture, which features prominent bone tenderness when you try to put weight on the area.",
+      "more": "Collagen fibers in your ligaments have a limited elastic zone where they stretch out under increased load, but exceeding this limit causes fiber rupture. The location of the ligament matters significantly for recovery because blood flow to intra-articular ligaments inside a joint capsule is diminished compared to extra-capsular ligaments located outside the capsule. Your ligaments adapt to training by increasing their cross-sectional area, but when a ligament is immobilized, it rapidly weakens. Maintaining normal daily activity is important to preserve the mechanical properties of your ligaments. Risk factors for these injuries include fatigue, overuse, poor equipment, and a lack of proper stretching or warming up, which normally helps increase blood flow and joint flexibility. When a joint is injured, doctors can often make a diagnosis clinically through physical examination, though x-rays help rule out bone fractures and magnetic resonance imaging can examine surrounding soft tissue.",
+      "deep": "Sprains are officially classified into three degrees based on the extent of damage. A first-degree sprain involves minor stretching and structural damage with mild swelling and bruising, but no joint instability. A second-degree sprain involves a partial tear, moderate swelling, tenderness, and some joint instability or difficulty bearing weight. A third-degree sprain involves a complete rupture or tear of the ligament, sometimes pulling a piece of bone away, and leads to severe joint instability, bruising, and a complete inability to apply weight. Common trouble spots include the ankle, which often happens from rolling the joint inward or outward on uneven surfaces, and the knee, which is vulnerable to intense pivoting on a planted leg during contact sports. Wrists frequently suffer sprains after a fall onto an outstretched hand, while the back and neck experience sprains from poor lifting mechanics or sudden hyperextension. While mild cases recover with conservative care, severe third-degree sprains require surgical fixation, prolonged immobilization, and physical therapy to restore joint function.",
+      "takeaway": "Inspect any injured joint for severe pain, bruising, or an inability to bear weight that signals a moderate or severe tear requiring medical evaluation rather than simple rest and ice.",
+      "source": {
+        "title": "Sprain",
+        "url": "https://en.wikipedia.org/wiki/Sprain"
+      },
+      "audio": {
+        "quick": "lessons/2026-12-01-sprain-quick.mp3",
+        "more": "lessons/2026-12-01-sprain-more.mp3",
+        "deep": "lessons/2026-12-01-sprain-deep.mp3"
       }
     }
   ],
